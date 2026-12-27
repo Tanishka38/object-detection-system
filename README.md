@@ -2,6 +2,9 @@
 
 Object detection with a pretrained YOLO26n model, OpenCV and Streamlit.
 
+## Demo
+![App screenshot](screenshots/demo.png)
+
 ## Features
 - Image upload with bounding boxes, labels, confidence scores and object counts
 - Video upload with annotated video download
